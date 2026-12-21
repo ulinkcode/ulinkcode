@@ -1,0 +1,18 @@
+### u0c0d3 (`ulinkcode`)
+
+Systems and security engineer working on C/C++, binary analysis, firmware emulation, and fuzzing.
+
+#### Selected Upstream Contributions
+
+- **FreeRDP/FreeRDP** — [#14694](https://github.com/FreeRDP/FreeRDP/pull/14694): Enforce exact simple NDR length when `min == 0` in smartcard utils.
+- **radareorg/radare2** — [#27940](https://github.com/radareorg/radare2/pull/27940): Fix x86 `IRET`/`IRETD`/`IRETQ` and `SYSRET` stack effects, ESIL, and memory access metadata across Capstone and Zydis plugins.
+- **AFLplusplus/AFLplusplus** — [#2973](https://github.com/AFLplusplus/AFLplusplus/pull/2973): Match `ck_strdup`/`ck_free` allocator usage and guard `unlink(NULL)` in `afl-showmap`, `afl-cmin`, and `afl-tmin`.
+- **e-m-b-a/emba** — [#2264](https://github.com/e-m-b-a/emba/pull/2264): Verify and replace untrusted emulator binaries inside firmware rootfs in `S115` (CWE-426).
+
+#### Areas of Interest
+
+- C/C++ standard libraries, compilers, and disassemblers
+- Executable & firmware binary format parsing
+- Fuzzing harnesses, memory safety, and emulation hardening
+
+Contact: `yulinke2025@outlook.com`
