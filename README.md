@@ -1,6 +1,10 @@
 ### u0c0d3 (`ulinkcode`)
 
-Systems and security engineer working on C/C++, binary analysis, firmware emulation, and fuzzing.
+Systems and security engineer working on C/C++, binary analysis, firmware emulation, and structure-aware fuzzing.
+
+#### Featured Project
+
+- **[MutForge](https://github.com/ulinkcode/mutforge)** (`C++20`, zero external dependencies) — Native-speed structure-aware fuzzing (`LLVMFuzzerCustomMutator`), Clang AST IR extraction, `llvm-cov` frontier slicing, deterministic ASan crash proving (`verify-patch`), and a zero-dependency stdio MCP server for AI coding agents.
 
 #### Selected Upstream Contributions
 
